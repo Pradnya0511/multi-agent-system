@@ -120,7 +120,7 @@ Follow the instructions displayed in the terminal to provide your task.
 
 Input:
 
-Write an introduction about Artificial Intelligence.
+Create a 7-day Python learning plan for a complete beginner.
 
 Expected workflow:
 
