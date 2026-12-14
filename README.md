@@ -180,4 +180,4 @@ It uses Python, OpenAI API and Object-Oriented Programming concepts to create a 
 
 This project demonstrates practical knowledge of AI agents, prompt engineering, API integration, task delegation and workflow orchestration.
 
-Project Status: Learning Project.
+Project Status: Learning Project. 
